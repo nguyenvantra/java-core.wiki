@@ -14,3 +14,4 @@
 * [Scope of variables](https://github.com/nguyenvantra/java-core/wiki/Scope-of-variables)
 * [Loop in Java](https://github.com/nguyenvantra/java-core/wiki/Loop-in-Java)
 * [For Loop in Java | Important points](https://github.com/nguyenvantra/java-core/wiki/For-Loop-in-Java-%7C-Important-points)
+* [Decision Making in Java](https://github.com/nguyenvantra/java-core/wiki/Decision-Making-in-Java)
